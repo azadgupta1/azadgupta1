@@ -41,7 +41,7 @@
 
 - Working on **Drut**, an enterprise Governance, Risk and Compliance (GRC) platform that helps automate risk, audit and compliance processes.
 - Involved in backend development, API implementation and working with existing enterprise application architecture.
-- Working with **C#, .NET, ASP.NET Core, Python and MySQL** across different development tasks.
+- Working with **C#, .NET, ASP.NET Core, Python and MSSQL** across different development tasks.
 - Contributing to regulatory monitoring automation involving updates and notifications from regulatory bodies such as MCA, SEBI, RBI, NSE and BSE.
 - Working with REST APIs, database operations and backend services.
 
