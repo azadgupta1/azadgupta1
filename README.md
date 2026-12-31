@@ -1,4 +1,115 @@
+
 <h1 align="center" style="color:#22d3ee;">Hi, I'm Azad Gupta</h1>
+<h3 align="center" style="color:#a78bfa;">Software Engineer | India 🇮🇳</h3>
+
+<p align="center" style="color:#e5e7eb;">
+  Building scalable applications and backend systems.<br/>
+  Interested in solving real-world problems through software engineering.<br/>
+  Exploring AI, Machine Learning and practical AI integrations.<br/>
+  Open to collaborations and interesting opportunities.<br/>
+  ✉️ Contact me at: <b>azad236820@gmail.com</b>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=azadgupta1&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=azadgupta1&theme=algolia&no-frame=true&row=2&column=3" alt="GitHub Trophies" />
+  </a>
+</p>
+
+---
+
+### 🧑‍💻 About Me
+
+- 💼 Software Engineer at **ARCON**.
+- 🔭 Working on enterprise software and backend development.
+- 🌱 Exploring Machine Learning, AI and system design.
+- 💻 Interested in backend engineering, scalable applications and problem-solving.
+- 📫 Reach me at **azad236820@gmail.com**.
+
+---
+
+### 💼 Professional Experience
+
+**Software Engineer | ARCON**  
+`June 2026 – Present`
+
+- Working on **Drut**, an enterprise Governance, Risk and Compliance (GRC) platform that helps automate risk, audit and compliance processes.
+- Involved in backend development, API implementation and working with existing enterprise application architecture.
+- Working with **C#, .NET, ASP.NET Core, Python and MySQL** across different development tasks.
+- Contributing to regulatory monitoring automation involving updates and notifications from regulatory bodies such as MCA, SEBI, RBI, NSE and BSE.
+- Working with REST APIs, database operations and backend services.
+
+---
+
+### 🚀 Projects
+
+**IntelliCodeAI** – AI-powered GitHub code review assistant.
+
+**StreamAI** – Real-time streaming application integrating video processing and AI-powered transcription.
+
+**Nuvora** – A skill-exchange platform built using the PERN stack.
+
+---
+
+### 🌐 Connect with me
+
+<p align="center">
+<a href="https://linkedin.com/in/azad-gupta-b03a6b252" target="blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://codeforces.com/profile/azadgupta" target="blank">
+  <img src="https://img.shields.io/badge/Codeforces-22c55e?style=for-the-badge&logo=codeforces&logoColor=white" />
+</a>
+<a href="https://www.leetcode.com/azadgupta23" target="blank">
+  <img src="https://img.shields.io/badge/LeetCode-f97316?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+</p>
+
+---
+
+### ⚒️ Languages & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,cs,dotnet,python,html,css,js,react,nodejs,express,postgresql,mysql,tailwind,postman&theme=dark" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=azadgupta1&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"
+    alt="GitHub Stats"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=azadgupta1&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=azadgupta1&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
+</p>
+
+
+
+
+
+
+<!-- <h1 align="center" style="color:#22d3ee;">Hi, I'm Azad Gupta</h1>
 <h3 align="center" style="color:#a78bfa;">Software Engineer| India 🇮🇳</h3>
 
 <p align="center" style="color:#e5e7eb;">
@@ -75,7 +186,7 @@ Currently Working on StreamAI<br/>
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=azadgupta1&layout=compact&theme=tokyonight&hide_border=true"
     alt="Top Languages"
   />
-</p>
+</p> -->
 
 
 <!-- <h1 align="center">Hi 👋, I'm Azad Gupta</h1>
@@ -149,3 +260,4 @@ Currently Working on StreamAI<br/>
     alt="Top Languages"
   />
 </p> -->
+<!--  -->
